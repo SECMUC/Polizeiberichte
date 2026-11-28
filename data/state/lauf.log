@@ -1,13 +1,13 @@
-══ Polizei-Collector · 2026-11-28T14:28:53+00:00 · Budget 25 min ══
+══ Polizei-Collector · 2026-11-28T22:13:36+00:00 · Budget 25 min ══
 
 [1] Neue Pressemitteilungen entdecken
-  ✓ uebersicht: {'eintraege_gesamt': 220, 'relevant': 51, 'neu': 0}
+  ✓ uebersicht: {'eintraege_gesamt': 221, 'relevant': 51, 'neu': 0}
   ✓ archiv:MUC: {'treffer': 8, 'neu': 0, 'ab': '2026-11-21'}
   ✓ archiv:OBN: {'treffer': 2, 'neu': 0, 'ab': '2026-11-21'}
   ✓ archiv:OBS: {'treffer': 8, 'neu': 0, 'ab': '2026-11-21'}
   ✓ archiv:SWN: {'treffer': 5, 'neu': 0, 'ab': '2026-11-21'}
   ✓ telegram:PressePolizeiMuenchen: {'links': 55, 'neu': 0}
 
-[2] Abruf: 10 Dokumente (Warteschlange 5, Nachprüfung 10)
+[2] Abruf: 0 Dokumente (Warteschlange 5, Nachprüfung 0)
 
-══ Fertig: {'neu_pm': 0, 'neu_meldungen': 0, 'aktualisiert_pm': 0, 'abgerufen': 10, 'social_neu': 0} · Warteschlange 5 · 0 Fehler ══
+══ Fertig: {'neu_pm': 0, 'neu_meldungen': 0, 'aktualisiert_pm': 0, 'abgerufen': 0, 'social_neu': 0} · Warteschlange 5 · 0 Fehler ══
