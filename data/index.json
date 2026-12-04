@@ -1,13 +1,13 @@
 {
  "schema": 2,
- "aktualisiert": "2026-12-03T05:31:41+00:00",
+ "aktualisiert": "2026-12-04T06:18:10+00:00",
  "zeitraum": {
   "von": "2025-01-01",
-  "bis": "2026-12-02"
+  "bis": "2026-12-03"
  },
  "summen": {
-  "pressemitteilungen": 2749,
-  "meldungen": 9513,
+  "pressemitteilungen": 2754,
+  "meldungen": 9530,
   "social": 0,
   "warteschlange": 5
  },
@@ -38,13 +38,14 @@
    "monat": "2026-12",
    "datei_meldungen": "meldungen/2026-12.json",
    "datei_social": null,
-   "meldungen": 17,
-   "pressemitteilungen": 8,
+   "meldungen": 34,
+   "pressemitteilungen": 13,
    "social": 0,
    "pp": {
-    "PP München": 12,
-    "PP Oberbayern Nord": 3,
-    "PP Oberbayern Süd": 2
+    "PP München": 19,
+    "PP Oberbayern Süd": 3,
+    "PP Oberbayern Nord": 5,
+    "PP Schwaben Nord": 7
    }
   },
   {
@@ -371,40 +372,40 @@
   }
  ],
  "letzter_lauf": {
-  "zeit": "2026-12-03T05:31:41+00:00",
-  "dauer_sek": 20,
+  "zeit": "2026-12-04T06:18:10+00:00",
+  "dauer_sek": 19,
   "modus": "täglich",
   "budget_erreicht": false,
   "quellen": {
    "uebersicht": {
     "ok": true,
-    "eintraege_gesamt": 231,
-    "relevant": 54,
-    "neu": 4
+    "eintraege_gesamt": 234,
+    "relevant": 56,
+    "neu": 5
    },
    "archiv:MUC": {
     "ok": true,
     "treffer": 8,
     "neu": 0,
-    "ab": "2026-11-26"
+    "ab": "2026-11-27"
    },
    "archiv:OBN": {
     "ok": true,
-    "treffer": 4,
+    "treffer": 6,
     "neu": 0,
-    "ab": "2026-11-26"
+    "ab": "2026-11-27"
    },
    "archiv:OBS": {
     "ok": true,
-    "treffer": 10,
+    "treffer": 8,
     "neu": 0,
-    "ab": "2026-11-26"
+    "ab": "2026-11-27"
    },
    "archiv:SWN": {
     "ok": true,
-    "treffer": 7,
+    "treffer": 6,
     "neu": 0,
-    "ab": "2026-11-26"
+    "ab": "2026-11-27"
    },
    "telegram:PressePolizeiMuenchen": {
     "ok": true,
@@ -417,12 +418,12 @@
    }
   },
   "statistik": {
-   "neu_pm": 4,
+   "neu_pm": 5,
    "neu_meldungen": 17,
    "aktualisiert_pm": 0,
-   "abgerufen": 9,
+   "abgerufen": 8,
    "social_neu": 0,
-   "http_anfragen": 21,
+   "http_anfragen": 20,
    "http_fehler": 0,
    "fehlerarten": {}
   },
