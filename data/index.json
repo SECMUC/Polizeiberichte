@@ -1,13 +1,13 @@
 {
  "schema": 2,
- "aktualisiert": "2026-12-04T22:42:26+00:00",
+ "aktualisiert": "2026-12-05T14:40:22+00:00",
  "zeitraum": {
   "von": "2025-01-01",
   "bis": "2026-12-04"
  },
  "summen": {
-  "pressemitteilungen": 2758,
-  "meldungen": 9546,
+  "pressemitteilungen": 2759,
+  "meldungen": 9547,
   "social": 0,
   "warteschlange": 5
  },
@@ -38,14 +38,14 @@
    "monat": "2026-12",
    "datei_meldungen": "meldungen/2026-12.json",
    "datei_social": null,
-   "meldungen": 50,
-   "pressemitteilungen": 17,
+   "meldungen": 51,
+   "pressemitteilungen": 18,
    "social": 0,
    "pp": {
-    "PP Schwaben Nord": 18,
     "PP Oberbayern Nord": 7,
-    "PP Oberbayern Süd": 3,
-    "PP München": 22
+    "PP Schwaben Nord": 19,
+    "PP München": 22,
+    "PP Oberbayern Süd": 3
    }
   },
   {
@@ -372,40 +372,40 @@
   }
  ],
  "letzter_lauf": {
-  "zeit": "2026-12-04T22:42:26+00:00",
-  "dauer_sek": 24,
+  "zeit": "2026-12-05T14:40:22+00:00",
+  "dauer_sek": 22,
   "modus": "täglich",
   "budget_erreicht": false,
   "quellen": {
    "uebersicht": {
     "ok": true,
-    "eintraege_gesamt": 254,
-    "relevant": 60,
-    "neu": 4
+    "eintraege_gesamt": 234,
+    "relevant": 52,
+    "neu": 1
    },
    "archiv:MUC": {
     "ok": true,
-    "treffer": 9,
+    "treffer": 7,
     "neu": 0,
-    "ab": "2026-11-27"
+    "ab": "2026-11-28"
    },
    "archiv:OBN": {
     "ok": true,
     "treffer": 8,
     "neu": 0,
-    "ab": "2026-11-27"
+    "ab": "2026-11-28"
    },
    "archiv:OBS": {
     "ok": true,
-    "treffer": 8,
+    "treffer": 6,
     "neu": 0,
-    "ab": "2026-11-27"
+    "ab": "2026-11-28"
    },
    "archiv:SWN": {
     "ok": true,
     "treffer": 7,
     "neu": 0,
-    "ab": "2026-11-27"
+    "ab": "2026-11-28"
    },
    "telegram:PressePolizeiMuenchen": {
     "ok": true,
@@ -418,12 +418,12 @@
    }
   },
   "statistik": {
-   "neu_pm": 4,
-   "neu_meldungen": 16,
+   "neu_pm": 1,
+   "neu_meldungen": 1,
    "aktualisiert_pm": 0,
-   "abgerufen": 12,
+   "abgerufen": 10,
    "social_neu": 0,
-   "http_anfragen": 24,
+   "http_anfragen": 22,
    "http_fehler": 0,
    "fehlerarten": {}
   },

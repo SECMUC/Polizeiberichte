@@ -1,5 +1,24 @@
 [
  {
+  "id": "112518",
+  "url": "https://www.polizei.bayern.de/aktuelles/pressemitteilungen/112518/index.html",
+  "pp": "PP Schwaben Nord",
+  "pp_name": "Polizeipräsidium Schwaben Nord",
+  "veroeffentlicht": "2026-12-04",
+  "titel": "Medieninfo Nordschwaben - 04.12.2026 - Behördenübergreifende Schwerpunktkontrollen",
+  "text": "TERMINHINWEIS | TERMINERINNERUNG\nMobile Wache unterwegs\nDie aktuellen Termine sind für Sie unter folgendem Link aufgeführt:\nDie Bayerische Polizei - Termine der Mobilen Wache des PP SWN\nAUGSBURG - Polizeimeldungen aus dem Stadtgebiet\n1928 – Behördenübergreifende Schwerpunktkontrollen\nStadtgebiet – Am Freitag (04.12.2026) führte das Polizeipräsidium Schwaben Nord gemeinsam mit dem Zoll und der Stadt Augsburg in der Zeit von 17:30 Uhr bis 23:00 Uhr behördenübergreifende Kontrollen in Augsburg durch.\nZiel der konzertierten Kontrollaktion war die ganzheitliche Prüfung von Gewerbetreibenden. Insgesamt überprüften die Behörden sechs Betriebe im Stadtgebiet Augsburg.\nDie Lebensmittelbehörde der Stadt Augsburg ahndete unter anderem Verstöße gegen das Infektionsschutzgesetz, lebensmittel- und hygienerechtliche Vorschriften, die Preisangabenverordnung, die Kosmetikverordnung und die Betriebssicherheitsverordnung. Das Ordnungsamt stellte Verstöße gegen den Glücksspielstaatsvertrag 2021 und mehrere Verstöße gegen die Spielverordnung fest.\nDie Zollbehörde leitete mehrere Strafverfahren ein. Dabei ergab sich der Anfangsverdacht des Leistungsmissbrauchs. Außerdem wurde festgestellt, dass Personen nicht ordnungsgemäß zur Sozialversicherung gemeldet waren. Daneben wurden Verstöße gegen das Sozialgesetzbuch festgestellt.\nDie Polizei stellte zudem illegale Geldgewinnspielautomaten fest, die wegen des Anfangsverdachts des illegalen Glücksspiels sichergestellt wurden.",
+  "sha256": "ae313de8f601b43620d350bb21fc8907a889a747cacf0d89c06c02aac131bd0c",
+  "anzahl_meldungen": 1,
+  "quellen": [
+   "archiv",
+   "uebersicht"
+  ],
+  "zeitstempel_quelle": "2026-12-04T22:32:00+00:00",
+  "erstmals_erfasst": "2026-12-05T14:40:13+00:00",
+  "zuletzt_geprueft": "2026-12-05T14:40:13+00:00",
+  "revision": 0
+ },
+ {
   "id": "112507",
   "url": "https://www.polizei.bayern.de/aktuelles/pressemitteilungen/112507/index.html",
   "pp": "PP Oberbayern Nord",
@@ -15,7 +34,7 @@
   ],
   "zeitstempel_quelle": "2026-12-04T12:43:00+00:00",
   "erstmals_erfasst": "2026-12-04T22:42:15+00:00",
-  "zuletzt_geprueft": "2026-12-04T22:42:15+00:00",
+  "zuletzt_geprueft": "2026-12-05T14:40:13+00:00",
   "revision": 0
  },
  {
@@ -34,7 +53,7 @@
   ],
   "zeitstempel_quelle": "2026-12-04T12:40:00+00:00",
   "erstmals_erfasst": "2026-12-04T22:42:16+00:00",
-  "zuletzt_geprueft": "2026-12-04T22:42:16+00:00",
+  "zuletzt_geprueft": "2026-12-05T14:40:14+00:00",
   "revision": 0
  },
  {
@@ -53,7 +72,7 @@
   ],
   "zeitstempel_quelle": "2026-12-04T12:18:00+00:00",
   "erstmals_erfasst": "2026-12-04T22:42:17+00:00",
-  "zuletzt_geprueft": "2026-12-04T22:42:17+00:00",
+  "zuletzt_geprueft": "2026-12-05T14:40:16+00:00",
   "revision": 0
  },
  {
@@ -73,7 +92,7 @@
   ],
   "zeitstempel_quelle": "2026-12-04T10:39:00+00:00",
   "erstmals_erfasst": "2026-12-04T22:42:18+00:00",
-  "zuletzt_geprueft": "2026-12-04T22:42:18+00:00",
+  "zuletzt_geprueft": "2026-12-05T14:40:17+00:00",
   "revision": 0
  },
  {
@@ -92,7 +111,7 @@
   ],
   "zeitstempel_quelle": "2026-12-03T14:48:00+00:00",
   "erstmals_erfasst": "2026-12-04T06:18:04+00:00",
-  "zuletzt_geprueft": "2026-12-04T22:42:19+00:00",
+  "zuletzt_geprueft": "2026-12-05T14:40:18+00:00",
   "revision": 0
  },
  {
@@ -111,7 +130,7 @@
   ],
   "zeitstempel_quelle": "2026-12-03T14:28:00+00:00",
   "erstmals_erfasst": "2026-12-04T06:18:04+00:00",
-  "zuletzt_geprueft": "2026-12-04T22:42:20+00:00",
+  "zuletzt_geprueft": "2026-12-05T14:40:18+00:00",
   "revision": 0
  },
  {
@@ -130,7 +149,7 @@
   ],
   "zeitstempel_quelle": "2026-12-03T12:37:00+00:00",
   "erstmals_erfasst": "2026-12-04T06:18:06+00:00",
-  "zuletzt_geprueft": "2026-12-04T22:42:21+00:00",
+  "zuletzt_geprueft": "2026-12-05T14:40:20+00:00",
   "revision": 0
  },
  {
@@ -149,7 +168,7 @@
   ],
   "zeitstempel_quelle": "2026-12-03T11:12:00+00:00",
   "erstmals_erfasst": "2026-12-04T06:18:06+00:00",
-  "zuletzt_geprueft": "2026-12-04T22:42:22+00:00",
+  "zuletzt_geprueft": "2026-12-05T14:40:20+00:00",
   "revision": 0
  },
  {
@@ -169,7 +188,7 @@
   ],
   "zeitstempel_quelle": "2026-12-03T10:38:00+00:00",
   "erstmals_erfasst": "2026-12-04T06:18:08+00:00",
-  "zuletzt_geprueft": "2026-12-04T22:42:23+00:00",
+  "zuletzt_geprueft": "2026-12-05T14:40:22+00:00",
   "revision": 0
  },
  {
