@@ -1,13 +1,13 @@
 {
  "schema": 2,
- "aktualisiert": "2026-12-07T17:29:16+00:00",
+ "aktualisiert": "2026-12-08T17:06:52+00:00",
  "zeitraum": {
   "von": "2025-01-01",
-  "bis": "2026-12-07"
+  "bis": "2026-12-08"
  },
  "summen": {
-  "pressemitteilungen": 2766,
-  "meldungen": 9572,
+  "pressemitteilungen": 2768,
+  "meldungen": 9586,
   "social": 0,
   "warteschlange": 5
  },
@@ -38,14 +38,14 @@
    "monat": "2026-12",
    "datei_meldungen": "meldungen/2026-12.json",
    "datei_social": null,
-   "meldungen": 76,
-   "pressemitteilungen": 25,
+   "meldungen": 90,
+   "pressemitteilungen": 27,
    "social": 0,
    "pp": {
-    "PP München": 30,
-    "PP Oberbayern Nord": 8,
+    "PP Schwaben Nord": 40,
+    "PP München": 36,
     "PP Oberbayern Süd": 6,
-    "PP Schwaben Nord": 32
+    "PP Oberbayern Nord": 8
    }
   },
   {
@@ -372,40 +372,40 @@
   }
  ],
  "letzter_lauf": {
-  "zeit": "2026-12-07T17:29:16+00:00",
-  "dauer_sek": 19,
+  "zeit": "2026-12-08T17:06:52+00:00",
+  "dauer_sek": 15,
   "modus": "täglich",
   "budget_erreicht": false,
   "quellen": {
    "uebersicht": {
     "ok": true,
-    "eintraege_gesamt": 255,
-    "relevant": 57,
-    "neu": 4
+    "eintraege_gesamt": 248,
+    "relevant": 56,
+    "neu": 2
    },
    "archiv:MUC": {
     "ok": true,
     "treffer": 8,
     "neu": 0,
-    "ab": "2026-11-30"
+    "ab": "2026-12-01"
    },
    "archiv:OBN": {
     "ok": true,
     "treffer": 8,
     "neu": 0,
-    "ab": "2026-11-30"
+    "ab": "2026-12-01"
    },
    "archiv:OBS": {
     "ok": true,
-    "treffer": 9,
+    "treffer": 6,
     "neu": 0,
-    "ab": "2026-11-30"
+    "ab": "2026-12-01"
    },
    "archiv:SWN": {
     "ok": true,
     "treffer": 8,
     "neu": 0,
-    "ab": "2026-11-30"
+    "ab": "2026-12-01"
    },
    "telegram:PressePolizeiMuenchen": {
     "ok": true,
@@ -418,12 +418,12 @@
    }
   },
   "statistik": {
-   "neu_pm": 4,
-   "neu_meldungen": 20,
+   "neu_pm": 2,
+   "neu_meldungen": 14,
    "aktualisiert_pm": 0,
-   "abgerufen": 7,
+   "abgerufen": 8,
    "social_neu": 0,
-   "http_anfragen": 19,
+   "http_anfragen": 16,
    "http_fehler": 0,
    "fehlerarten": {}
   },
