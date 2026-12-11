@@ -1,13 +1,13 @@
 {
  "schema": 2,
- "aktualisiert": "2026-12-10T21:17:11+00:00",
+ "aktualisiert": "2026-12-11T22:20:18+00:00",
  "zeitraum": {
   "von": "2025-01-01",
-  "bis": "2026-12-10"
+  "bis": "2026-12-11"
  },
  "summen": {
-  "pressemitteilungen": 2775,
-  "meldungen": 9614,
+  "pressemitteilungen": 2778,
+  "meldungen": 9629,
   "social": 0,
   "warteschlange": 5
  },
@@ -38,14 +38,14 @@
    "monat": "2026-12",
    "datei_meldungen": "meldungen/2026-12.json",
    "datei_social": null,
-   "meldungen": 118,
-   "pressemitteilungen": 34,
+   "meldungen": 133,
+   "pressemitteilungen": 37,
    "social": 0,
    "pp": {
-    "PP Schwaben Nord": 53,
+    "PP Schwaben Nord": 60,
+    "PP München": 55,
     "PP Oberbayern Nord": 10,
-    "PP Oberbayern Süd": 7,
-    "PP München": 48
+    "PP Oberbayern Süd": 8
    }
   },
   {
@@ -372,40 +372,40 @@
   }
  ],
  "letzter_lauf": {
-  "zeit": "2026-12-10T21:17:11+00:00",
-  "dauer_sek": 17,
+  "zeit": "2026-12-11T22:20:18+00:00",
+  "dauer_sek": 18,
   "modus": "täglich",
   "budget_erreicht": false,
   "quellen": {
    "uebersicht": {
     "ok": true,
-    "eintraege_gesamt": 256,
-    "relevant": 55,
+    "eintraege_gesamt": 255,
+    "relevant": 53,
     "neu": 3
    },
    "archiv:MUC": {
     "ok": true,
     "treffer": 7,
     "neu": 0,
-    "ab": "2026-12-03"
+    "ab": "2026-12-04"
    },
    "archiv:OBN": {
     "ok": true,
-    "treffer": 7,
+    "treffer": 5,
     "neu": 0,
-    "ab": "2026-12-03"
+    "ab": "2026-12-04"
    },
    "archiv:OBS": {
     "ok": true,
     "treffer": 5,
     "neu": 0,
-    "ab": "2026-12-03"
+    "ab": "2026-12-04"
    },
    "archiv:SWN": {
     "ok": true,
     "treffer": 7,
     "neu": 0,
-    "ab": "2026-12-03"
+    "ab": "2026-12-04"
    },
    "telegram:PressePolizeiMuenchen": {
     "ok": true,
@@ -419,11 +419,11 @@
   },
   "statistik": {
    "neu_pm": 3,
-   "neu_meldungen": 16,
+   "neu_meldungen": 15,
    "aktualisiert_pm": 0,
-   "abgerufen": 9,
+   "abgerufen": 10,
    "social_neu": 0,
-   "http_anfragen": 17,
+   "http_anfragen": 18,
    "http_fehler": 0,
    "fehlerarten": {}
   },
