@@ -1,13 +1,13 @@
 {
  "schema": 2,
- "aktualisiert": "2026-12-16T01:29:42+00:00",
+ "aktualisiert": "2026-12-16T16:16:57+00:00",
  "zeitraum": {
   "von": "2025-01-01",
-  "bis": "2026-12-15"
+  "bis": "2026-12-16"
  },
  "summen": {
-  "pressemitteilungen": 2789,
-  "meldungen": 9666,
+  "pressemitteilungen": 2792,
+  "meldungen": 9675,
   "social": 0,
   "warteschlange": 5
  },
@@ -38,14 +38,14 @@
    "monat": "2026-12",
    "datei_meldungen": "meldungen/2026-12.json",
    "datei_social": null,
-   "meldungen": 170,
-   "pressemitteilungen": 48,
+   "meldungen": 179,
+   "pressemitteilungen": 51,
    "social": 0,
    "pp": {
-    "PP Schwaben Nord": 79,
+    "PP Oberbayern Nord": 13,
+    "PP Schwaben Nord": 84,
     "PP Oberbayern Süd": 11,
-    "PP München": 67,
-    "PP Oberbayern Nord": 13
+    "PP München": 71
    }
   },
   {
@@ -372,20 +372,20 @@
   }
  ],
  "letzter_lauf": {
-  "zeit": "2026-12-16T01:29:42+00:00",
-  "dauer_sek": 17,
+  "zeit": "2026-12-16T16:16:57+00:00",
+  "dauer_sek": 20,
   "modus": "täglich",
   "budget_erreicht": false,
   "quellen": {
    "uebersicht": {
     "ok": true,
-    "eintraege_gesamt": 228,
-    "relevant": 44,
-    "neu": 5
+    "eintraege_gesamt": 237,
+    "relevant": 47,
+    "neu": 3
    },
    "archiv:MUC": {
     "ok": true,
-    "treffer": 6,
+    "treffer": 7,
     "neu": 0,
     "ab": "2026-12-09"
    },
@@ -403,7 +403,7 @@
    },
    "archiv:SWN": {
     "ok": true,
-    "treffer": 5,
+    "treffer": 7,
     "neu": 0,
     "ab": "2026-12-09"
    },
@@ -418,12 +418,12 @@
    }
   },
   "statistik": {
-   "neu_pm": 5,
-   "neu_meldungen": 13,
+   "neu_pm": 3,
+   "neu_meldungen": 9,
    "aktualisiert_pm": 0,
-   "abgerufen": 8,
+   "abgerufen": 11,
    "social_neu": 0,
-   "http_anfragen": 16,
+   "http_anfragen": 19,
    "http_fehler": 0,
    "fehlerarten": {}
   },
