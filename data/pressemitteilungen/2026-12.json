@@ -1,5 +1,24 @@
 [
  {
+  "id": "113273",
+  "url": "https://www.polizei.bayern.de/aktuelles/pressemitteilungen/113273/index.html",
+  "pp": "PP Oberbayern Süd",
+  "pp_name": "Polizeipräsidium Oberbayern Süd",
+  "veroeffentlicht": "2026-12-23",
+  "titel": "Brand eines Einfamilienhauses in Rosenheim – Kriminalpolizei ermittelt zur Brandursache",
+  "text": "ROSENHEIM, OT AISING. Am späten Dienstagabend, 22. Dezember 2026, griff ein Carport-Brand in Aising auf ein Wohnhaus sowie zwei weitere Gebäude über. Ein 6-jähriges Mädchen wurde schwer verletzt in eine Spezialklinik gebracht. Die 37-jährige Mutter erlitt leichte Verletzungen. Den Einsatzkräften der Feuerwehr gelang es das Feuer vollständig zu löschen. Der Sachschaden wir auf einen siebenstelligen Betrag geschätzt. Die Kriminalpolizei Rosenheim hat die Ermittlungen übernommen.\nAm Dienstagabend (22. Dezember 2026) gegen 23:36 Uhr, wurde die Integrierte Leitstelle Rosenheim über einen Brand eines Carports in der Caspar-Filser-Straße in Rosenheim informiert. Die Flammen gingen auf das zugehörige Wohnhaus sowie auf zwei weitere Gebäude über.\nAufgrund der Ausbreitung des Brandes waren zahlreiche Einsatzkräfte vor Ort: Neben den Feuerwehren aus Aising, Aisingerwies, Rosenheim und Westerndorf St. Peter waren zudem umfangreiche Kräfte der Polizeiinspektionen Rosenheim und Bad Aibling, der Zentralen Einsatzdienste Bad Aibling, der Verkehrspolizei Rosenheim sowie der Grenzpolizeiinspektion Raubling und weiterer umliegender Dienststellen im Einsatz.\nDie Einsatzkräfte evakuierten vorsorglich die Bewohner der umliegenden Häuser und richteten eine Verletztensammelstelle sowie eine Anlaufstelle für die betroffenen Anwohner ein.\nUnter erheblichem Aufwand konnte der Brand durch die Floriansjünger rasch unter Kontrolle gebracht und schließlich in den frühen Morgenstunden des Mittwochs vollständig gelöscht werden.\nNach derzeitigem Kenntnisstand konnte ein 6-jähriges Mädchen durch Feuerwehrkräfte aus dem brennenden Gebäude gerettet werden. Das Kind erlitt schwere Brandverletzungen und wurde zur medizinischen Versorgung in eine Münchner Klinik eingeliefert. Die Mutter des Kindes erlitt leichte Verletzungen.\nZwei Wohnhäuser in der Caspar-Filser-Straße und im Siedlerweg sind derzeit nicht mehr bewohnbar; die Bewohner sind vorübergehend bei Angehörigen untergebracht.\nDer Gesamtschaden wird nach ersten Schätzungen im siebenstelligen Bereich beziffert.\nIn Zusammenarbeit mit dem Bauhof der Stadt Rosenheim wurden Umleitungen für den Frühverkehr eingerichtet, die zwischenzeitlich wieder aufgehoben werden konnten.\nDie ersten polizeilichen Maßnahmen vor Ort erfolgten durch die örtlich zuständige Polizeiinspektion Rosenheim. Die Ermittlungen wurden noch am Abend durch Beamte des Kriminaldauerdienstes der Kriminalpolizeiinspektion Rosenheim übernommen. Brandfahnder des Kommissariats 1 der Kriminalpolizeiinspektion Rosenheim setzen die Untersuchungen unter Sachleitung der Staatsanwaltschaft Traunstein, Zweigstelle Rosenheim, nun fort.\nDie Brandursache ist derzeit unklar und Gegenstand der laufenden kriminalpolizeilichen Ermittlungen.",
+  "sha256": "b9bbe06fb96cc5310723c0369ba1ae14815910317dd24d033c4ee4d6953bff7f",
+  "anzahl_meldungen": 1,
+  "quellen": [
+   "archiv",
+   "uebersicht"
+  ],
+  "zeitstempel_quelle": "2026-12-23T09:35:00+00:00",
+  "erstmals_erfasst": "2026-12-23T12:38:24+00:00",
+  "zuletzt_geprueft": "2026-12-23T12:38:24+00:00",
+  "revision": 0
+ },
+ {
   "id": "113225",
   "url": "https://www.polizei.bayern.de/aktuelles/pressemitteilungen/113225/index.html",
   "pp": "PP Schwaben Nord",
@@ -15,7 +34,7 @@
   ],
   "zeitstempel_quelle": "2026-12-22T14:08:00+00:00",
   "erstmals_erfasst": "2026-12-22T21:00:11+00:00",
-  "zuletzt_geprueft": "2026-12-22T21:00:11+00:00",
+  "zuletzt_geprueft": "2026-12-23T12:38:25+00:00",
   "revision": 0
  },
  {
@@ -34,7 +53,7 @@
   ],
   "zeitstempel_quelle": "2026-12-22T13:50:00+00:00",
   "erstmals_erfasst": "2026-12-22T21:00:12+00:00",
-  "zuletzt_geprueft": "2026-12-22T21:00:12+00:00",
+  "zuletzt_geprueft": "2026-12-23T12:38:26+00:00",
   "revision": 0
  },
  {
@@ -54,7 +73,7 @@
   ],
   "zeitstempel_quelle": "2026-12-22T10:53:00+00:00",
   "erstmals_erfasst": "2026-12-22T21:00:13+00:00",
-  "zuletzt_geprueft": "2026-12-22T21:00:13+00:00",
+  "zuletzt_geprueft": "2026-12-23T12:38:27+00:00",
   "revision": 0
  },
  {
@@ -73,7 +92,7 @@
   ],
   "zeitstempel_quelle": "2026-12-22T08:46:00+00:00",
   "erstmals_erfasst": "2026-12-22T12:56:14+00:00",
-  "zuletzt_geprueft": "2026-12-22T12:56:14+00:00",
+  "zuletzt_geprueft": "2026-12-23T12:38:28+00:00",
   "revision": 0
  },
  {
@@ -92,7 +111,7 @@
   ],
   "zeitstempel_quelle": "2026-12-21T14:27:00+00:00",
   "erstmals_erfasst": "2026-12-21T22:43:47+00:00",
-  "zuletzt_geprueft": "2026-12-22T12:56:15+00:00",
+  "zuletzt_geprueft": "2026-12-23T12:38:29+00:00",
   "revision": 0
  },
  {
@@ -111,7 +130,7 @@
   ],
   "zeitstempel_quelle": "2026-12-21T14:15:00+00:00",
   "erstmals_erfasst": "2026-12-21T22:43:48+00:00",
-  "zuletzt_geprueft": "2026-12-22T12:56:16+00:00",
+  "zuletzt_geprueft": "2026-12-23T12:38:30+00:00",
   "revision": 0
  },
  {
@@ -131,7 +150,7 @@
   ],
   "zeitstempel_quelle": "2026-12-21T11:04:00+00:00",
   "erstmals_erfasst": "2026-12-21T13:28:27+00:00",
-  "zuletzt_geprueft": "2026-12-22T12:56:17+00:00",
+  "zuletzt_geprueft": "2026-12-23T12:38:31+00:00",
   "revision": 0
  },
  {
@@ -150,7 +169,7 @@
   ],
   "zeitstempel_quelle": "2026-12-21T10:44:00+00:00",
   "erstmals_erfasst": "2026-12-21T13:28:28+00:00",
-  "zuletzt_geprueft": "2026-12-22T12:56:18+00:00",
+  "zuletzt_geprueft": "2026-12-23T12:38:32+00:00",
   "revision": 0
  },
  {
