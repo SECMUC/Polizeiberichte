@@ -1,5 +1,43 @@
 [
  {
+  "id": "113344",
+  "url": "https://www.polizei.bayern.de/aktuelles/pressemitteilungen/113344/index.html",
+  "pp": "PP Oberbayern Nord",
+  "pp_name": "Polizeipräsidium Oberbayern Nord",
+  "veroeffentlicht": "2026-12-25",
+  "titel": "Täter scheitern bei EInbruch in Einfamilienhaus",
+  "text": "INGOLSTADT. Bislang unbekannte Täter versuchten in den späten Nachmittagsstunden des 24.12.2026 in ein Einfamilienhaus in Unterhaunstadt einzubrechen. Die Kriminellen nutzten dabei die kurze Abwesenheit der Hauseigentümer, die in der Zeit von 16:45 Uhr und 18:30 Uhr auf einen Spaziergang unterwegs waren. Als sie zurückkamen, stellten sie Hebelspuren an mehreren Fenstern fest. Den Tätern gelang es jedoch nicht, ins Haus einzubrechen, so dass sie ohne Diebesbeute das Anwesen wieder verlassen mussten. Es entstand ein Sachschaden in Höhe von rund 2000 Euro.\nZeugen, die am Tattag verdächtige Wahrnehmungen am Mailinger Weg gemacht haben, werden gebeten, diese der Kriminalpolizei Ingolstadt unter der Telefonnummer 0841-9343-0 zu melden.",
+  "sha256": "86d02181e7e5b1aab91e4fc4eb1f3f4a21ea7e93164203e8c4f49872f9f9c29d",
+  "anzahl_meldungen": 1,
+  "quellen": [
+   "archiv",
+   "uebersicht"
+  ],
+  "zeitstempel_quelle": "2026-12-25T16:08:00+00:00",
+  "erstmals_erfasst": "2026-12-25T20:49:31+00:00",
+  "zuletzt_geprueft": "2026-12-25T20:49:31+00:00",
+  "revision": 0
+ },
+ {
+  "id": "113343",
+  "url": "https://www.polizei.bayern.de/aktuelles/pressemitteilungen/113343/index.html",
+  "pp": "PP Oberbayern Nord",
+  "pp_name": "Polizeipräsidium Oberbayern Nord",
+  "veroeffentlicht": "2026-12-25",
+  "titel": "Einbruch in Supermarkt",
+  "text": "INGOLSTADT. Bislang unbekannte Täter brachen in der Nacht von Dienstag auf Mittwoch (22.12./23.12.2026) in einen Supermarkt am Franziskanerwasser ein.\nDurch Aufhebeln der Eingangstüre verschafften sie sich in der Zeit zwischen 19 Uhr abends und 09 Uhr morgens Zutritt in das Lebensmittelgeschäft. Aus diesem entwendeten sie diverse Kleinwaren und Bargeld in Höhe von etwa 1500 Euro.\nSachdienlichen Hinweise, die im Zusammenhang mit dem Einbruch stehen könnten, werden von der Kriminalpolizei Ingolstadt unter der Telefonnummer 0841-9343-0 entgegengenommen.",
+  "sha256": "7d4693360cb87370d175dd5eabc405d3efb5ad03e0278304de6a22dfa37e7952",
+  "anzahl_meldungen": 1,
+  "quellen": [
+   "archiv",
+   "uebersicht"
+  ],
+  "zeitstempel_quelle": "2026-12-25T16:03:00+00:00",
+  "erstmals_erfasst": "2026-12-25T20:49:32+00:00",
+  "zuletzt_geprueft": "2026-12-25T20:49:32+00:00",
+  "revision": 0
+ },
+ {
   "id": "113285",
   "url": "https://www.polizei.bayern.de/aktuelles/pressemitteilungen/113285/index.html",
   "pp": "PP Schwaben Nord",
