@@ -1,6 +1,6 @@
 {
  "schema": 2,
- "aktualisiert": "2026-12-26T11:53:40+00:00",
+ "aktualisiert": "2026-12-26T19:39:21+00:00",
  "zeitraum": {
   "von": "2025-01-01",
   "bis": "2026-12-25"
@@ -372,14 +372,14 @@
   }
  ],
  "letzter_lauf": {
-  "zeit": "2026-12-26T11:53:40+00:00",
-  "dauer_sek": 10,
+  "zeit": "2026-12-26T19:39:21+00:00",
+  "dauer_sek": 8,
   "modus": "täglich",
   "budget_erreicht": false,
   "quellen": {
    "uebersicht": {
     "ok": true,
-    "eintraege_gesamt": 176,
+    "eintraege_gesamt": 178,
     "relevant": 37,
     "neu": 0
    },
@@ -421,9 +421,9 @@
    "neu_pm": 0,
    "neu_meldungen": 0,
    "aktualisiert_pm": 0,
-   "abgerufen": 2,
+   "abgerufen": 0,
    "social_neu": 0,
-   "http_anfragen": 10,
+   "http_anfragen": 8,
    "http_fehler": 0,
    "fehlerarten": {}
   },
