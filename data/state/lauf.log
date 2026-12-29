@@ -1,13 +1,13 @@
-══ Polizei-Collector · 2026-12-28T14:45:59+00:00 · Budget 25 min ══
+══ Polizei-Collector · 2026-12-29T00:16:50+00:00 · Budget 25 min ══
 
 [1] Neue Pressemitteilungen entdecken
-  ✓ uebersicht: {'eintraege_gesamt': 191, 'relevant': 39, 'neu': 3}
-  ✓ archiv:MUC: {'treffer': 5, 'neu': 0, 'ab': '2026-12-21'}
-  ✓ archiv:OBN: {'treffer': 4, 'neu': 0, 'ab': '2026-12-21'}
-  ✓ archiv:OBS: {'treffer': 4, 'neu': 0, 'ab': '2026-12-21'}
-  ✓ archiv:SWN: {'treffer': 5, 'neu': 0, 'ab': '2026-12-21'}
+  ✓ uebersicht: {'eintraege_gesamt': 192, 'relevant': 39, 'neu': 0}
+  ✓ archiv:MUC: {'treffer': 4, 'neu': 0, 'ab': '2026-12-22'}
+  ✓ archiv:OBN: {'treffer': 3, 'neu': 0, 'ab': '2026-12-22'}
+  ✓ archiv:OBS: {'treffer': 3, 'neu': 0, 'ab': '2026-12-22'}
+  ✓ archiv:SWN: {'treffer': 4, 'neu': 0, 'ab': '2026-12-22'}
   ✓ telegram:PressePolizeiMuenchen: {'links': 57, 'neu': 0}
 
-[2] Abruf: 5 Dokumente (Warteschlange 8, Nachprüfung 2)
+[2] Abruf: 0 Dokumente (Warteschlange 5, Nachprüfung 0)
 
-══ Fertig: {'neu_pm': 3, 'neu_meldungen': 12, 'aktualisiert_pm': 0, 'abgerufen': 5, 'social_neu': 0} · Warteschlange 5 · 0 Fehler ══
+══ Fertig: {'neu_pm': 0, 'neu_meldungen': 0, 'aktualisiert_pm': 0, 'abgerufen': 0, 'social_neu': 0} · Warteschlange 5 · 0 Fehler ══
