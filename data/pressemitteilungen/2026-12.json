@@ -1,5 +1,24 @@
 [
  {
+  "id": "113538",
+  "url": "https://www.polizei.bayern.de/aktuelles/pressemitteilungen/113538/index.html",
+  "pp": "PP Schwaben Nord",
+  "pp_name": "Polizeipräsidium Schwaben Nord",
+  "veroeffentlicht": "2026-12-31",
+  "titel": "Medieninfo Nordschwaben - 31.12.2026",
+  "text": "AUGSBURG - Polizeimeldungen aus dem Stadtgebiet\n2044 - Polizei ermittelt nach Sachbeschädigung an Glasfaserverteiler\nINNENSTADT - In der Nacht auf Donnerstag (31.12.2026) öffneten bislang unbekannte Täter im Bereich Grottenau einen Verteilerkasten der Stadtwerke Augsburg gewaltsam und beschädigten hierbei mehrere Glasfaserkabel.\nInfolge der Beschädigung kommt es im Bereich zwischen Staatstheater und Karolinenstraße bei mehreren Hundert Anschlüssen derzeit zu Ausfällen bei Internet und Festnetztelefonie. Die aktuell laufenden Reparaturarbeiten dauern an.\nDie Polizei ermittelt nun wegen Sachbeschädigung.\nZeugenaufruf:\nPersonen, die in der Nacht auf Donnerstag im Bereich Grottenau verdächtige Wahrnehmungen gemacht haben oder Hinweise auf die Täter geben können, werden gebeten, sich unter der Telefonnummer 0821/323-2110 bei der Polizeiinspektion Augsburg Mitte zu melden.",
+  "sha256": "7763d99d1bcf3b556a52c98e4ffa1f80dbecf914dbe3dbb71ca898888620359d",
+  "anzahl_meldungen": 1,
+  "quellen": [
+   "archiv",
+   "uebersicht"
+  ],
+  "zeitstempel_quelle": "2026-12-31T12:44:00+00:00",
+  "erstmals_erfasst": "2026-12-31T13:26:03+00:00",
+  "zuletzt_geprueft": "2026-12-31T13:26:03+00:00",
+  "revision": 0
+ },
+ {
   "id": "113518",
   "url": "https://www.polizei.bayern.de/aktuelles/pressemitteilungen/113518/index.html",
   "pp": "PP Oberbayern Süd",
@@ -15,7 +34,7 @@
   ],
   "zeitstempel_quelle": "2026-12-30T13:38:00+00:00",
   "erstmals_erfasst": "2026-12-30T21:38:36+00:00",
-  "zuletzt_geprueft": "2026-12-30T21:38:36+00:00",
+  "zuletzt_geprueft": "2026-12-31T13:26:04+00:00",
   "revision": 0
  },
  {
@@ -34,7 +53,7 @@
   ],
   "zeitstempel_quelle": "2026-12-30T13:09:00+00:00",
   "erstmals_erfasst": "2026-12-30T21:38:36+00:00",
-  "zuletzt_geprueft": "2026-12-30T21:38:36+00:00",
+  "zuletzt_geprueft": "2026-12-31T13:26:05+00:00",
   "revision": 0
  },
  {
@@ -54,7 +73,7 @@
   ],
   "zeitstempel_quelle": "2026-12-30T10:57:00+00:00",
   "erstmals_erfasst": "2026-12-30T13:06:08+00:00",
-  "zuletzt_geprueft": "2026-12-30T13:06:08+00:00",
+  "zuletzt_geprueft": "2026-12-31T13:26:06+00:00",
   "revision": 0
  },
  {
@@ -73,7 +92,7 @@
   ],
   "zeitstempel_quelle": "2026-12-29T14:53:00+00:00",
   "erstmals_erfasst": "2026-12-29T21:54:36+00:00",
-  "zuletzt_geprueft": "2026-12-30T13:06:09+00:00",
+  "zuletzt_geprueft": "2026-12-31T13:26:07+00:00",
   "revision": 0
  },
  {
@@ -93,7 +112,7 @@
   ],
   "zeitstempel_quelle": "2026-12-29T10:53:00+00:00",
   "erstmals_erfasst": "2026-12-29T13:54:41+00:00",
-  "zuletzt_geprueft": "2026-12-30T13:06:10+00:00",
+  "zuletzt_geprueft": "2026-12-31T13:26:09+00:00",
   "revision": 0
  },
  {
@@ -112,7 +131,7 @@
   ],
   "zeitstempel_quelle": "2026-12-29T08:22:00+00:00",
   "erstmals_erfasst": "2026-12-29T13:54:42+00:00",
-  "zuletzt_geprueft": "2026-12-30T13:06:11+00:00",
+  "zuletzt_geprueft": "2026-12-31T13:26:09+00:00",
   "revision": 0
  },
  {

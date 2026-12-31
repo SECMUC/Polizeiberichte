@@ -1,5 +1,22 @@
 [
  {
+  "id": "113538-2044",
+  "pm_id": "113538",
+  "nr": "2044",
+  "pp": "PP Schwaben Nord",
+  "veroeffentlicht": "2026-12-31",
+  "tatdatum": "2026-12-31",
+  "uhrzeit": null,
+  "titel": "Polizei ermittelt nach Sachbeschädigung an Glasfaserverteiler",
+  "ort": "INNENSTADT",
+  "ort_quelle": "text",
+  "abschnitt": "AUGSBURG - Polizeimeldungen aus dem Stadtgebiet",
+  "text": "INNENSTADT - In der Nacht auf Donnerstag (31.12.2026) öffneten bislang unbekannte Täter im Bereich Grottenau einen Verteilerkasten der Stadtwerke Augsburg gewaltsam und beschädigten hierbei mehrere Glasfaserkabel.\nInfolge der Beschädigung kommt es im Bereich zwischen Staatstheater und Karolinenstraße bei mehreren Hundert Anschlüssen derzeit zu Ausfällen bei Internet und Festnetztelefonie. Die aktuell laufenden Reparaturarbeiten dauern an.\nDie Polizei ermittelt nun wegen Sachbeschädigung.\nZeugenaufruf:\nPersonen, die in der Nacht auf Donnerstag im Bereich Grottenau verdächtige Wahrnehmungen gemacht haben oder Hinweise auf die Täter geben können, werden gebeten, sich unter der Telefonnummer 0821/323-2110 bei der Polizeiinspektion Augsburg Mitte zu melden.",
+  "url": "https://www.polizei.bayern.de/aktuelles/pressemitteilungen/113538/index.html",
+  "kategorie": "Sachbeschädigung",
+  "erfasst": "2026-12-31T13:26:03+00:00"
+ },
+ {
   "id": "113518-0",
   "pm_id": "113518",
   "nr": null,
